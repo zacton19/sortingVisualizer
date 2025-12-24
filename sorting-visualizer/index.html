@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorting Visualizer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script defer src="scripts/algorithms.js"></script>
+    <script defer src="scripts/app.js"></script>
+</head>
+<body>
+    <header class="app-header">
+        <h1>Sorting Visualizer</h1>
+        <p class="subtitle">Learn how sorting algorithms work with step-by-step animations</p>
+    </header>
+
+    <main class="app-main">
+        <section class="controls" aria-label="Controls">
+            <div class="control-row">
+                <label for="algorithm">Algorithm</label>
+                <div class="select-wrap">
+                    <select id="algorithm">
+                        <option value="bubble">Bubble Sort</option>
+                        <option value="insertion">Insertion Sort</option>
+                        <option value="selection">Selection Sort</option>
+                        <option value="merge">Merge Sort</option>
+                        <option value="quick">Quick Sort</option>
+                    </select>
+                    <span class="select-arrow" aria-hidden="true"></span>
+                </div>
+
+                <button id="generate">Generate Array</button>
+                <button id="sort" class="primary">Sort</button>
+                <button id="stop" class="danger" disabled>Stop</button>
+            </div>
+
+            <div class="control-row sliders">
+                <div class="slider-group">
+                    <label for="size">Size: <span id="sizeValue">40</span></label>
+                    <input type="range" id="size" min="5" max="150" value="40">
+                </div>
+                <div class="slider-group">
+                    <label for="speed">Speed: <span id="speedValue">50 steps/s</span></label>
+                    <input type="range" id="speed" min="1" max="200" value="50">
+                </div>
+            </div>
+        </section>
+
+        <section class="visualization" aria-label="Visualization">
+            <div id="bars" class="bars" role="img" aria-label="Array bars visualization"></div>
+        </section>
+
+        <section class="explanations" aria-label="Algorithm Explanation">
+            <h2>How it works</h2>
+            <p id="algoHow">Select an algorithm to see how it works.</p>
+            <div class="usage">
+                <h3>When to use it (examples)</h3>
+                <ul id="algoExamples"></ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="app-footer">
+        <span>Built with ❤️ to make algorithms intuitive</span>
+    </footer>
+    
+</body>
+</html>
+
+
